@@ -1,0 +1,9 @@
+#crating dataframe using dic-pandas
+import pandas as p
+d1={
+  "rno":[1,2,3],
+  "name":["chandana","sirisha","reethu"],
+  "dept":["MCA","MBA","MCA"]
+}
+dd=p.DataFrame(d1)
+print(dd)
