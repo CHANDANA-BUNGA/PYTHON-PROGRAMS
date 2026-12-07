@@ -1,0 +1,7 @@
+#mathematical operations
+import numpy as np
+A=np.array([10,20,30])
+B=np.array([5,10,15])
+print("addition=",A+B)
+print("subtraction=",A-B)
+print("Multiplication=",A*B)
